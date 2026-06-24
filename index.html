@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuantumX — Future Technology Corporation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-content">
+            <div class="loader-core">
+                <div class="loader-ring loader-ring-1"></div>
+                <div class="loader-ring loader-ring-2"></div>
+                <div class="loader-ring loader-ring-3"></div>
+                <div class="loader-dot"></div>
+            </div>
+            <div class="loader-logo">QuantumX</div>
+            <div class="loader-text">Initializing Quantum Systems</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar" id="loader-bar"></div>
+            </div>
+            <div class="loader-percent" id="loader-percent">0%</div>
+        </div>
+    </div>
+
+    <!-- ==================== BACKGROUND ENGINE ==================== -->
+    <div id="bg-engine" class="bg-engine">
+        <canvas id="space-canvas" class="space-canvas"></canvas>
+        <div class="cosmic-fog cosmic-fog-1"></div>
+        <div class="cosmic-fog cosmic-fog-2"></div>
+        <div class="cosmic-fog cosmic-fog-3"></div>
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="aurora aurora-3"></div>
+        <div class="tech-grid-overlay"></div>
+        <div class="light-waves light-wave-1"></div>
+        <div class="light-waves light-wave-2"></div>
+        <div class="energy-core-bg">
+            <div class="energy-ring energy-ring-1"></div>
+            <div class="energy-ring energy-ring-2"></div>
+            <div class="energy-ring energy-ring-3"></div>
+            <div class="energy-ring energy-ring-4"></div>
+            <div class="energy-core-center"></div>
+        </div>
+        <div class="warp-speed-layer"></div>
+        <div class="parallax-layer parallax-layer-1"></div>
+        <div class="parallax-layer parallax-layer-2"></div>
+    </div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="main-nav" class="main-nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">⬡</span>
+                <span class="logo-text">Quantum<span class="logo-accent">X</span></span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#technologies" class="nav-link" data-section="technologies">Technologies</a></li>
+                <li><a href="#quantum" class="nav-link" data-section="quantum">Quantum</a></li>
+                <li><a href="#ai" class="nav-link" data-section="ai">AI</a></li>
+                <li><a href="#timeline" class="nav-link" data-section="timeline">Timeline</a></li>
+                <li><a href="#labs" class="nav-link" data-section="labs">Labs</a></li>
+                <li><a href="#products" class="nav-link" data-section="products">Products</a></li>
+                <li><a href="#dashboard" class="nav-link" data-section="dashboard">Dashboard</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-element">
+                <span class="badge-dot"></span>
+                Next Generation Technology Platform
+            </div>
+            <h1 class="hero-title reveal-element">
+                <span class="hero-line hero-line-1">The Future of</span>
+                <span class="hero-line hero-line-2">Quantum <span class="gradient-text">Computing</span></span>
+                <span class="hero-line hero-line-3">Starts Here</span>
+            </h1>
+            <p class="hero-description reveal-element">
+                QuantumX is pioneering the convergence of quantum computing, artificial intelligence, and advanced cryptography to solve humanity's most complex challenges. We are building the infrastructure for the next century of technological evolution.
+            </p>
+            <div class="hero-buttons reveal-element">
+                <a href="#technologies" class="btn btn-primary btn-glow">
+                    <span class="btn-icon">◈</span>
+                    Explore Technologies
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <span class="btn-icon">▷</span>
+                    Watch Presentation
+                </a>
+            </div>
+            <div class="hero-stats reveal-element">
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="2847">0</div>
+                    <div class="hero-stat-label">Quantum Cores Active</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="156">0</div>
+                    <div class="hero-stat-label">Research Facilities</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="43">0</div>
+                    <div class="hero-stat-label">Countries Connected</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="99" data-suffix=".9%">0</div>
+                    <div class="hero-stat-label">System Uptime</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span class="scroll-text">Scroll to Explore</span>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Who We Are</span>
+                <h2 class="section-title">About <span class="gradient-text">QuantumX</span></h2>
+                <p class="section-subtitle">Building the technological backbone of tomorrow's civilization through quantum innovation and artificial intelligence research.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card about-card-main reveal-element">
+                    <div class="about-visual">
+                        <div class="about-orb">
+                            <div class="orb-ring orb-ring-1"></div>
+                            <div class="orb-ring orb-ring-2"></div>
+                            <div class="orb-ring orb-ring-3"></div>
+                            <div class="orb-center"></div>
+                        </div>
+                    </div>
+                    <h3 class="about-card-title">Our Mission</h3>
+                    <p class="about-card-text">QuantumX was founded with a singular vision: to democratize quantum computing and make it accessible to every industry, government, and research institution on Earth. We believe that the computational revolution of the 21st century will be powered by quantum mechanics, and we are positioning ourselves at the forefront of this transformation. Our team of over 12,000 scientists, engineers, and visionaries work tirelessly across 43 countries to push the boundaries of what is computationally possible.</p>
+                </div>
+                <div class="about-card reveal-element">
+                    <div class="about-icon">⬡</div>
+                    <h3 class="about-card-title">Quantum Supremacy</h3>
+                    <p class="about-card-text">We achieved the first practical demonstration of quantum advantage in commercial applications, solving optimization problems in seconds that would take classical supercomputers millennia to process. Our proprietary qubit architecture maintains coherence for unprecedented durations.</p>
+                </div>
+                <div class="about-card reveal-element">
+                    <div class="about-icon">◈</div>
+                    <h3 class="about-card-title">AI Integration</h3>
+                    <p class="about-card-text">Our hybrid quantum-classical AI systems combine the pattern recognition capabilities of deep learning with the exponential processing power of quantum algorithms. This creates intelligence systems that can model complex real-world phenomena with extraordinary accuracy.</p>
+                </div>
+                <div class="about-card reveal-element">
+                    <div class="about-icon">⬢</div>
+                    <h3 class="about-card-title">Global Infrastructure</h3>
+                    <p class="about-card-text">With 156 research facilities spanning six continents, QuantumX operates the world's largest distributed quantum computing network. Our quantum internet backbone enables secure, instantaneous communication between any two points on the globe.</p>
+                </div>
+                <div class="about-card reveal-element">
+                    <div class="about-icon">◇</div>
+                    <h3 class="about-card-title">Ethical Framework</h3>
+                    <p class="about-card-text">We maintain the industry's most rigorous ethical guidelines for quantum and AI development. Our independent oversight board ensures that every technology we develop serves humanity's best interests and adheres to principles of transparency and accountability.</p>
+                </div>
+            </div>
+            <div class="about-values reveal-element">
+                <div class="value-item">
+                    <div class="value-number">01</div>
+                    <h4>Innovation First</h4>
+                    <p>Every decision we make is guided by the pursuit of breakthrough discoveries that reshape entire industries.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">02</div>
+                    <h4>Open Science</h4>
+                    <p>We publish over 3,000 peer-reviewed papers annually, contributing to the global body of quantum knowledge.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">03</div>
+                    <h4>Sustainable Tech</h4>
+                    <p>Our quantum systems operate at 94% energy efficiency compared to equivalent classical computing clusters.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">04</div>
+                    <h4>Human Centered</h4>
+                    <p>Technology must serve people. Every product we build is designed to amplify human capability and creativity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FUTURE TECHNOLOGIES SECTION ==================== -->
+    <section id="technologies" class="section technologies-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Core Capabilities</span>
+                <h2 class="section-title">Future <span class="gradient-text">Technologies</span></h2>
+                <p class="section-subtitle">Explore the 20+ cutting-edge technology domains where QuantumX is defining the next era of computing and intelligence.</p>
+            </div>
+            <div class="tech-filter reveal-element">
+                <button class="filter-btn active" data-filter="all">All Technologies</button>
+                <button class="filter-btn" data-filter="quantum">Quantum</button>
+                <button class="filter-btn" data-filter="ai">Artificial Intelligence</button>
+                <button class="filter-btn" data-filter="security">Security</button>
+                <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+                <button class="filter-btn" data-filter="biotech">BioTech</button>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card reveal-element" data-category="quantum">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">⚛</div>
+                    <h3 class="tech-card-title">Quantum Error Correction</h3>
+                    <p class="tech-card-desc">Advanced topological codes that achieve fault-tolerant quantum computation with error rates below 10^-12, enabling reliable execution of complex quantum algorithms at scale.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Quantum</span>
+                        <span class="tech-tag">Error Correction</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Accuracy</span>
+                        <span>99.97%</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="ai">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🧠</div>
+                    <h3 class="tech-card-title">Neural Architecture Search</h3>
+                    <p class="tech-card-desc">Quantum-accelerated NAS that discovers optimal neural network architectures 10,000x faster than classical approaches, finding configurations humans could never conceive.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Deep Learning</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Speedup</span>
+                        <span>10,000x</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="security">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🔐</div>
+                    <h3 class="tech-card-title">Post-Quantum Cryptography</h3>
+                    <p class="tech-card-desc">Lattice-based encryption protocols resistant to both classical and quantum attacks, securing communications for the next 100 years of computing advancement.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Security</span>
+                        <span class="tech-tag">Cryptography</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Key Strength</span>
+                        <span>4096-bit</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="quantum">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🌀</div>
+                    <h3 class="tech-card-title">Quantum Entanglement Networks</h3>
+                    <p class="tech-card-desc">Distributed entanglement distribution systems enabling instantaneous quantum state transfer across our global network of 2,847 quantum nodes with zero latency degradation.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Quantum</span>
+                        <span class="tech-tag">Networking</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Nodes</span>
+                        <span>2,847</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="ai">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">👁</div>
+                    <h3 class="tech-card-title">Quantum Computer Vision</h3>
+                    <p class="tech-card-desc">Vision systems that process and understand visual data using quantum parallel processing, achieving real-time scene understanding with contextual awareness beyond classical limits.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Vision</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Accuracy</span>
+                        <span>99.4%</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="infrastructure">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🌐</div>
+                    <h3 class="tech-card-title">Quantum Internet Protocol</h3>
+                    <p class="tech-card-desc">The world's first production-grade quantum internet protocol stack, enabling secure quantum communication channels between any two endpoints in our global network.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Infrastructure</span>
+                        <span class="tech-tag">Protocol</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Bandwidth</span>
+                        <span>∞ Qubits/s</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="biotech">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🧬</div>
+                    <h3 class="tech-card-title">Quantum Drug Discovery</h3>
+                    <p class="tech-card-desc">Molecular simulation engines that model protein folding and drug interactions at quantum mechanical precision, reducing drug discovery timelines from years to weeks.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">BioTech</span>
+                        <span class="tech-tag">Pharma</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Time Saved</span>
+                        <span>87%</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="quantum">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">❄</div>
+                    <h3 class="tech-card-title">Cryogenic Quantum Systems</h3>
+                    <p class="tech-card-desc">Next-generation dilution refrigerators achieving temperatures of 10 millikelvin with 99.99% stability, providing the ultra-cold environment required for superconducting qubit operation.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Quantum</span>
+                        <span class="tech-tag">Hardware</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Temperature</span>
+                        <span>10mK</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="ai">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">💬</div>
+                    <h3 class="tech-card-title">Quantum NLP Engine</h3>
+                    <p class="tech-card-desc">Natural language processing systems powered by quantum semantic analysis, understanding context, nuance, and intent with superhuman comprehension across 140 languages.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">NLP</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Languages</span>
+                        <span>140+</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="security">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🛡</div>
+                    <h3 class="tech-card-title">Quantum Key Distribution</h3>
+                    <p class="tech-card-desc">Physically unbreakable encryption key distribution using quantum mechanical principles. Any interception attempt instantly alerts all parties and invalidates the compromised key.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Security</span>
+                        <span class="tech-tag">QKD</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Security</span>
+                        <span>Absolute</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="infrastructure">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">☁</div>
+                    <h3 class="tech-card-title">Quantum Cloud Platform</h3>
+                    <p class="tech-card-desc">Enterprise-grade cloud infrastructure providing on-demand access to quantum computing resources with automatic workload optimization and hybrid classical-quantum scheduling.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Cloud</span>
+                        <span class="tech-tag">Enterprise</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Uptime</span>
+                        <span>99.999%</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="ai">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🤖</div>
+                    <h3 class="tech-card-title">Autonomous Decision Systems</h3>
+                    <p class="tech-card-desc">AI systems that make real-time strategic decisions in complex multi-variable environments, used in logistics, finance, and emergency response with superhuman optimization.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Autonomous</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Decisions/s</span>
+                        <span>10M+</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="quantum">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">⚡</div>
+                    <h3 class="tech-card-title">Quantum Annealing Engine</h3>
+                    <p class="tech-card-desc">Specialized quantum processors designed for optimization problems, finding global minima in complex energy landscapes that contain trillions of local optima traps.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Quantum</span>
+                        <span class="tech-tag">Optimization</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Qubits</span>
+                        <span>10,000+</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="biotech">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🔬</div>
+                    <h3 class="tech-card-title">Genomic Quantum Analysis</h3>
+                    <p class="tech-card-desc">Complete human genome analysis in under 3 minutes using quantum pattern matching, identifying disease markers, ancestry data, and personalized treatment pathways simultaneously.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">BioTech</span>
+                        <span class="tech-tag">Genomics</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Analysis Time</span>
+                        <span>< 3 min</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="infrastructure">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">📡</div>
+                    <h3 class="tech-card-title">Satellite Quantum Links</h3>
+                    <p class="tech-card-desc">Low Earth orbit satellite constellation providing quantum-encrypted communication channels to any point on Earth, with 48 active satellites ensuring continuous global coverage.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Infrastructure</span>
+                        <span class="tech-tag">Satellite</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Satellites</span>
+                        <span>48</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="ai">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🎵</div>
+                    <h3 class="tech-card-title">Generative Quantum AI</h3>
+                    <p class="tech-card-desc">Creative AI systems that generate novel molecular structures, materials, musical compositions, and architectural designs by exploring quantum probability spaces of creative possibility.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Generative</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Novelty Rate</span>
+                        <span>94.2%</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="security">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🔍</div>
+                    <h3 class="tech-card-title">Quantum Threat Detection</h3>
+                    <p class="tech-card-desc">Cybersecurity systems that use quantum algorithms to detect zero-day vulnerabilities and advanced persistent threats before they can be exploited, with predictive threat modeling.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Security</span>
+                        <span class="tech-tag">Detection</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Detection Rate</span>
+                        <span>99.99%</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="quantum">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🔗</div>
+                    <h3 class="tech-card-title">Quantum Blockchain</h3>
+                    <p class="tech-card-desc">Distributed ledger technology secured by quantum mechanical principles, providing tamper-proof transaction records with quantum-random consensus mechanisms and instant finality.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Quantum</span>
+                        <span class="tech-tag">Blockchain</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>TPS</span>
+                        <span>1M+</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="infrastructure">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🏗</div>
+                    <h3 class="tech-card-title">Edge Quantum Computing</h3>
+                    <p class="tech-card-desc">Miniaturized quantum processing units deployed at network edges, bringing quantum computing power directly to IoT devices, autonomous vehicles, and smart city infrastructure.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Edge</span>
+                        <span class="tech-tag">IoT</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Form Factor</span>
+                        <span>1U Rack</span>
+                    </div>
+                </div>
+                <div class="tech-card reveal-element" data-category="biotech">
+                    <div class="tech-card-glow"></div>
+                    <div class="tech-card-icon">🧪</div>
+                    <h3 class="tech-card-title">Quantum Material Science</h3>
+                    <p class="tech-card-desc">Simulation of novel materials at the atomic level, discovering superconductors, battery materials, and structural compounds with properties never before observed in nature.</p>
+                    <div class="tech-card-tags">
+                        <span class="tech-tag">Materials</span>
+                        <span class="tech-tag">Simulation</span>
+                    </div>
+                    <div class="tech-card-metric">
+                        <span>Materials Found</span>
+                        <span>14,000+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== QUANTUM COMPUTING SECTION ==================== -->
+    <section id="quantum" class="section quantum-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Core Technology</span>
+                <h2 class="section-title">Quantum <span class="gradient-text">Computing</span></h2>
+                <p class="section-subtitle">Our quantum processors operate at the fundamental limits of physics, harnessing the power of superposition and entanglement to solve previously impossible problems.</p>
+            </div>
+            <div class="quantum-grid">
+                <div class="quantum-visual reveal-element">
+                    <div class="qubit-system">
+                        <div class="qubit-orbit qubit-orbit-1">
+                            <div class="qubit-particle"></div>
+                        </div>
+                        <div class="qubit-orbit qubit-orbit-2">
+                            <div class="qubit-particle"></div>
+                        </div>
+                        <div class="qubit-orbit qubit-orbit-3">
+                            <div class="qubit-particle"></div>
+                        </div>
+                        <div class="qubit-nucleus">
+                            <span>|ψ⟩</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="quantum-info reveal-element">
+                    <div class="quantum-feature">
+                        <h3>Superconducting Qubit Architecture</h3>
+                        <p>Our proprietary transmon qubit design achieves coherence times exceeding 500 microseconds, with gate fidelities above 99.9%. This enables the execution of deep quantum circuits with hundreds of logical operations before decoherence becomes a limiting factor.</p>
+                        <div class="quantum-progress">
+                            <div class="progress-label">
+                                <span>Gate Fidelity</span>
+                                <span>99.9%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="99.9"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quantum-feature">
+                        <h3>Topological Error Correction</h3>
+                        <p>Using surface codes and color codes implemented across our qubit arrays, we achieve logical error rates that decrease exponentially with code distance, making fault-tolerant quantum computing a present reality rather than a future promise.</p>
+                        <div class="quantum-progress">
+                            <div class="progress-label">
+                                <span>Error Suppression</span>
+                                <span>99.97%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="99.97"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quantum-feature">
+                        <h3>Quantum Volume Leadership</h3>
+                        <p>With a quantum volume exceeding 2^32, our systems can execute circuits of unprecedented complexity, enabling practical quantum advantage in chemistry, optimization, machine learning, and cryptography applications.</p>
+                        <div class="quantum-progress">
+                            <div class="progress-label">
+                                <span>Quantum Volume</span>
+                                <span>2^32</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== AI SECTION ==================== -->
+    <section id="ai" class="section ai-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Intelligence Platform</span>
+                <h2 class="section-title">Artificial <span class="gradient-text">Intelligence</span></h2>
+                <p class="section-subtitle">Our hybrid quantum-classical AI systems represent a fundamental leap in machine intelligence, combining quantum speedup with deep learning architectures.</p>
+            </div>
+            <div class="ai-features">
+                <div class="ai-feature-card reveal-element">
+                    <div class="ai-feature-number">01</div>
+                    <h3>Quantum Neural Networks</h3>
+                    <p>Neural networks that leverage quantum superposition to process exponentially many training configurations simultaneously. Our QNN architecture achieves convergence in a fraction of the epochs required by classical networks, while discovering feature representations that exist in quantum Hilbert spaces inaccessible to classical systems.</p>
+                    <div class="ai-metrics">
+                        <div class="ai-metric">
+                            <div class="ai-metric-value" data-count="10000">0</div>
+                            <div class="ai-metric-label">x Training Speedup</div>
+                        </div>
+                        <div class="ai-metric">
+                            <div class="ai-metric-value" data-count="98">0</div>
+                            <div class="ai-metric-label">% Accuracy</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-feature-card reveal-element">
+                    <div class="ai-feature-number">02</div>
+                    <h3>Reinforcement Learning at Scale</h3>
+                    <p>Our quantum-accelerated reinforcement learning platform can simulate millions of parallel environments simultaneously, enabling agents to learn optimal strategies for complex real-world scenarios including autonomous navigation, resource allocation, and strategic planning in hours rather than months.</p>
+                    <div class="ai-metrics">
+                        <div class="ai-metric">
+                            <div class="ai-metric-value" data-count="500">0</div>
+                            <div class="ai-metric-label">M Environments</div>
+                        </div>
+                        <div class="ai-metric">
+                            <div class="ai-metric-value" data-count="47">0</div>
+                            <div class="ai-metric-label">Domains</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-feature-card reveal-element">
+                    <div class="ai-feature-number">03</div>
+                    <h3>Multimodal Understanding</h3>
+                    <p>Unified AI systems that seamlessly process and correlate information across text, images, audio, video, sensor data, and quantum states. Our multimodal models create holistic understanding of complex situations that surpasses human analytical capability across every modality.</p>
+                    <div class="ai-metrics">
+                        <div class="ai-metric">
+                            <div class="ai-metric-value" data-count="12">0</div>
+                            <div class="ai-metric-label">Modalities</div>
+                        </div>
+                        <div class="ai-metric">
+                            <div class="ai-metric-value" data-count="99">0</div>
+                            <div class="ai-metric-label">% Correlation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ai-showcase reveal-element">
+                <div class="ai-showcase-header">
+                    <h3>AI Performance Benchmark</h3>
+                    <p>Real-time comparison of QuantumX AI against industry standards</p>
+                </div>
+                <div class="ai-benchmark-grid">
+                    <div class="benchmark-item">
+                        <div class="benchmark-name">Image Recognition</div>
+                        <div class="benchmark-bar"><div class="benchmark-fill" data-width="98" style="--benchmark-color: #00f0ff"></div></div>
+                        <div class="benchmark-value">98.7%</div>
+                    </div>
+                    <div class="benchmark-item">
+                        <div class="benchmark-name">Language Understanding</div>
+                        <div class="benchmark-bar"><div class="benchmark-fill" data-width="96" style="--benchmark-color: #7b2fff"></div></div>
+                        <div class="benchmark-value">96.3%</div>
+                    </div>
+                    <div class="benchmark-item">
+                        <div class="benchmark-name">Predictive Analytics</div>
+                        <div class="benchmark-bar"><div class="benchmark-fill" data-width="94" style="--benchmark-color: #ff2d95"></div></div>
+                        <div class="benchmark-value">94.8%</div>
+                    </div>
+                    <div class="benchmark-item">
+                        <div class="benchmark-name">Autonomous Navigation</div>
+                        <div class="benchmark-bar"><div class="benchmark-fill" data-width="97" style="--benchmark-color: #00ff88"></div></div>
+                        <div class="benchmark-value">97.1%</div>
+                    </div>
+                    <div class="benchmark-item">
+                        <div class="benchmark-name">Drug Discovery</div>
+                        <div class="benchmark-bar"><div class="benchmark-fill" data-width="91" style="--benchmark-color: #ffaa00"></div></div>
+                        <div class="benchmark-value">91.5%</div>
+                    </div>
+                    <div class="benchmark-item">
+                        <div class="benchmark-name">Financial Modeling</div>
+                        <div class="benchmark-bar"><div class="benchmark-fill" data-width="95" style="--benchmark-color: #00f0ff"></div></div>
+                        <div class="benchmark-value">95.2%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INNOVATION TIMELINE ==================== -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Our Journey</span>
+                <h2 class="section-title">Innovation <span class="gradient-text">Timeline</span></h2>
+                <p class="section-subtitle">A decade of breakthroughs that have redefined the boundaries of computing and artificial intelligence.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item reveal-element" data-year="2015">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2015</span>
+                        <h3>Foundation of QuantumX</h3>
+                        <p>QuantumX was established in a small laboratory with a team of 12 quantum physicists and a bold vision to make quantum computing commercially viable within a decade. Initial seed funding of $50M was secured from visionary technology investors who believed in the transformative potential of quantum technology.</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-item-right reveal-element" data-year="2017">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2017</span>
+                        <h3>First 50-Qubit Processor</h3>
+                        <p>Achieved a major milestone with our first 50-qubit superconducting processor, demonstrating quantum volume that exceeded all competing platforms. This breakthrough validated our qubit architecture and attracted $500M in Series B funding to accelerate development.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-element" data-year="2019">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2019</span>
+                        <h3>Quantum Cloud Launch</h3>
+                        <p>Launched the world's first commercially available quantum cloud platform, providing enterprise customers with API access to real quantum hardware. Within the first year, over 2,000 organizations began running quantum workloads on our infrastructure.</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-item-right reveal-element" data-year="2020">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2020</span>
+                        <h3>Quantum Advantage Demonstrated</h3>
+                        <p>Published landmark paper demonstrating practical quantum advantage in molecular simulation, solving a chemistry problem in 4 hours that would require 10,000 years on the world's fastest classical supercomputer. This marked the transition from theoretical to practical quantum computing.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-element" data-year="2021">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2021</span>
+                        <h3>AI-Quantum Fusion</h3>
+                        <p>Successfully integrated quantum computing with deep learning architectures, creating the first hybrid quantum-classical AI system. This fusion enabled training of models with billions of parameters using a fraction of the energy and time required by purely classical approaches.</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-item-right reveal-element" data-year="2022">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022</span>
+                        <h3>Global Quantum Network</h3>
+                        <p>Activated our global quantum internet backbone connecting 43 countries through quantum-encrypted satellite and fiber optic links. This network provides physically unbreakable communication channels for governments, financial institutions, and healthcare systems worldwide.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-element" data-year="2023">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2023</span>
+                        <h3>10,000 Qubit Milestone</h3>
+                        <p>Achieved stable operation of a 10,000-qubit quantum processor with full error correction, enabling the execution of quantum algorithms with millions of gates. This milestone opened the door to solving real-world problems in drug discovery, climate modeling, and materials science.</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-item-right reveal-element" data-year="2024">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2024</span>
+                        <h3>QuantumX Nexus Platform</h3>
+                        <p>Launched the Nexus unified platform combining quantum computing, AI, and advanced analytics into a single enterprise solution. Over 50,000 organizations now use Nexus to accelerate research, optimize operations, and drive innovation across every major industry sector.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RESEARCH LABS SECTION ==================== -->
+    <section id="labs" class="section labs-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Innovation Centers</span>
+                <h2 class="section-title">Research <span class="gradient-text">Labs</span></h2>
+                <p class="section-subtitle">Our global network of research laboratories houses the world's most advanced quantum and AI research infrastructure.</p>
+            </div>
+            <div class="labs-grid">
+                <div class="lab-card reveal-element">
+                    <div class="lab-status lab-active"></div>
+                    <div class="lab-image-placeholder">
+                        <div class="lab-icon">🏛</div>
+                    </div>
+                    <h3>QuantumX Cambridge Lab</h3>
+                    <p class="lab-location">Cambridge, United Kingdom</p>
+                    <p class="lab-desc">Our European headquarters houses the world's largest quantum error correction research facility, with 200+ researchers working on fault-tolerant quantum computing architectures and topological qubit designs.</p>
+                    <div class="lab-stats">
+                        <div class="lab-stat"><span>240</span> Researchers</div>
+                        <div class="lab-stat"><span>1,200</span> Qubits</div>
+                    </div>
+                </div>
+                <div class="lab-card reveal-element">
+                    <div class="lab-status lab-active"></div>
+                    <div class="lab-image-placeholder">
+                        <div class="lab-icon">🏢</div>
+                    </div>
+                    <h3>QuantumX Silicon Valley</h3>
+                    <p class="lab-location">San Francisco, United States</p>
+                    <p class="lab-desc">The birthplace of our AI-quantum fusion research, this facility focuses on developing hybrid algorithms, quantum machine learning frameworks, and next-generation quantum neural network architectures.</p>
+                    <div class="lab-stats">
+                        <div class="lab-stat"><span>380</span> Researchers</div>
+                        <div class="lab-stat"><span>2,400</span> Qubits</div>
+                    </div>
+                </div>
+                <div class="lab-card reveal-element">
+                    <div class="lab-status lab-active"></div>
+                    <div class="lab-image-placeholder">
+                        <div class="lab-icon">🔬</div>
+                    </div>
+                    <h3>QuantumX Tokyo Institute</h3>
+                    <p class="lab-location">Tokyo, Japan</p>
+                    <p class="lab-desc">Specializing in quantum materials science and superconducting circuit design, our Tokyo lab has developed breakthrough fabrication techniques that have tripled qubit coherence times in the past two years.</p>
+                    <div class="lab-stats">
+                        <div class="lab-stat"><span>180</span> Researchers</div>
+                        <div class="lab-stat"><span>800</span> Qubits</div>
+                    </div>
+                </div>
+                <div class="lab-card reveal-element">
+                    <div class="lab-status lab-active"></div>
+                    <div class="lab-image-placeholder">
+                        <div class="lab-icon">🌏</div>
+                    </div>
+                    <h3>QuantumX Singapore Hub</h3>
+                    <p class="lab-location">Singapore</p>
+                    <p class="lab-desc">Our Asia-Pacific quantum networking center operates the region's quantum satellite ground stations and develops protocols for the quantum internet backbone connecting Southeast Asian nations.</p>
+                    <div class="lab-stats">
+                        <div class="lab-stat"><span>150</span> Researchers</div>
+                        <div class="lab-stat"><span>600</span> Qubits</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GLOBAL NETWORK SECTION ==================== -->
+    <section id="network" class="section network-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Worldwide Presence</span>
+                <h2 class="section-title">Global <span class="gradient-text">Network</span></h2>
+                <p class="section-subtitle">Our quantum infrastructure spans the globe, connecting research facilities, data centers, and satellite systems into a unified computing fabric.</p>
+            </div>
+            <div class="network-visual reveal-element">
+                <div class="network-globe">
+                    <div class="globe-ring globe-ring-1"></div>
+                    <div class="globe-ring globe-ring-2"></div>
+                    <div class="globe-ring globe-ring-3"></div>
+                    <div class="globe-center">
+                        <span>⬡</span>
+                    </div>
+                    <div class="globe-node node-1"><span></span></div>
+                    <div class="globe-node node-2"><span></span></div>
+                    <div class="globe-node node-3"><span></span></div>
+                    <div class="globe-node node-4"><span></span></div>
+                    <div class="globe-node node-5"><span></span></div>
+                    <div class="globe-node node-6"><span></span></div>
+                </div>
+            </div>
+            <div class="network-stats reveal-element">
+                <div class="network-stat-item">
+                    <div class="network-stat-icon">🌍</div>
+                    <div class="network-stat-value" data-count="43">0</div>
+                    <div class="network-stat-label">Countries</div>
+                </div>
+                <div class="network-stat-item">
+                    <div class="network-stat-icon">🏢</div>
+                    <div class="network-stat-value" data-count="156">0</div>
+                    <div class="network-stat-label">Facilities</div>
+                </div>
+                <div class="network-stat-item">
+                    <div class="network-stat-icon">📡</div>
+                    <div class="network-stat-value" data-count="48">0</div>
+                    <div class="network-stat-label">Satellites</div>
+                </div>
+                <div class="network-stat-item">
+                    <div class="network-stat-icon">🔗</div>
+                    <div class="network-stat-value" data-count="2847">0</div>
+                    <div class="network-stat-label">Quantum Nodes</div>
+                </div>
+                <div class="network-stat-item">
+                    <div class="network-stat-icon">⚡</div>
+                    <div class="network-stat-value" data-count="99" data-suffix=".99%">0</div>
+                    <div class="network-stat-label">Uptime</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCTS SECTION ==================== -->
+    <section id="products" class="section products-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Our Solutions</span>
+                <h2 class="section-title">QuantumX <span class="gradient-text">Products</span></h2>
+                <p class="section-subtitle">Enterprise-grade quantum and AI products designed to transform every industry from healthcare to finance, logistics to energy.</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Enterprise</div>
+                    <div class="product-icon">⬡</div>
+                    <h3>QuantumX Nexus</h3>
+                    <p>Unified quantum computing platform with integrated AI, analytics, and workflow orchestration. The single platform for enterprise quantum transformation.</p>
+                    <ul class="product-features">
+                        <li>Hybrid Quantum-Classical Runtime</li>
+                        <li>Visual Circuit Designer</li>
+                        <li>Auto-Optimization Engine</li>
+                        <li>Enterprise SSO & RBAC</li>
+                    </ul>
+                    <div class="product-price">From $49,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Platform</div>
+                    <div class="product-icon">◈</div>
+                    <h3>QuantumX Cloud</h3>
+                    <p>On-demand quantum computing resources with pay-per-use pricing. Access real quantum hardware through REST APIs and SDKs in Python, C++, and Rust.</p>
+                    <ul class="product-features">
+                        <li>Pay-Per-Qubit-Second Pricing</li>
+                        <li>Multi-Backend Support</li>
+                        <li>Job Queue Management</li>
+                        <li>99.999% SLA Guarantee</li>
+                    </ul>
+                    <div class="product-price">From $0.01/qubit-s</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Security</div>
+                    <div class="product-icon">🛡</div>
+                    <h3>QuantumX Shield</h3>
+                    <p>Post-quantum cryptographic security suite protecting your communications, data, and infrastructure against both classical and quantum cyber threats.</p>
+                    <ul class="product-features">
+                        <li>Quantum Key Distribution</li>
+                        <li>Post-Quantum TLS 2.0</li>
+                        <li>Zero-Trust Architecture</li>
+                        <li>Real-Time Threat Intelligence</li>
+                    </ul>
+                    <div class="product-price">From $25,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">AI</div>
+                    <div class="product-icon">🧠</div>
+                    <h3>QuantumX Mind</h3>
+                    <p>Enterprise AI platform powered by quantum neural networks. Train, deploy, and scale intelligent models with quantum-accelerated inference and training.</p>
+                    <ul class="product-features">
+                        <li>Quantum Neural Network SDK</li>
+                        <li>AutoML Pipeline</li>
+                        <li>Model Registry & Versioning</li>
+                        <li>Edge Deployment Support</li>
+                    </ul>
+                    <div class="product-price">From $35,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Analytics</div>
+                    <div class="product-icon">📊</div>
+                    <h3>QuantumX Insight</h3>
+                    <p>Real-time analytics engine that processes petabytes of data using quantum parallel algorithms, delivering insights and predictions with unprecedented speed.</p>
+                    <ul class="product-features">
+                        <li>Quantum Data Processing</li>
+                        <li>Predictive Analytics Engine</li>
+                        <li>Natural Language Queries</li>
+                        <li>Custom Dashboard Builder</li>
+                    </ul>
+                    <div class="product-price">From $15,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">DevTools</div>
+                    <div class="product-icon">⚙</div>
+                    <h3>QuantumX Studio</h3>
+                    <p>Integrated development environment for quantum programming. Design circuits visually, debug quantum states, and simulate systems with up to 40 qubits locally.</p>
+                    <ul class="product-features">
+                        <li>Visual Circuit Editor</li>
+                        <li>Quantum State Debugger</li>
+                        <li>Local Simulator (40 Qubits)</li>
+                        <li>Team Collaboration Tools</li>
+                    </ul>
+                    <div class="product-price">Free / Pro $299/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">BioTech</div>
+                    <div class="product-icon">🧬</div>
+                    <h3>QuantumX BioSim</h3>
+                    <p>Molecular simulation platform for pharmaceutical and biotechnology companies. Model protein interactions, drug binding, and metabolic pathways at quantum precision.</p>
+                    <ul class="product-features">
+                        <li>Quantum Molecular Dynamics</li>
+                        <li>Protein Folding Engine</li>
+                        <li>Drug Interaction Predictor</li>
+                        <li>Clinical Trial Optimizer</li>
+                    </ul>
+                    <div class="product-price">From $75,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Finance</div>
+                    <div class="product-icon">💹</div>
+                    <h3>QuantumX Finance</h3>
+                    <p>Quantum-powered financial modeling and risk analysis platform. Price complex derivatives, optimize portfolios, and detect market anomalies in real time.</p>
+                    <ul class="product-features">
+                        <li>Monte Carlo Quantum Simulator</li>
+                        <li>Portfolio Optimization Engine</li>
+                        <li>Fraud Detection System</li>
+                        <li>Regulatory Compliance AI</li>
+                    </ul>
+                    <div class="product-price">From $55,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Logistics</div>
+                    <div class="product-icon">🚀</div>
+                    <h3>QuantumX Route</h3>
+                    <p>Supply chain and logistics optimization platform using quantum annealing to solve vehicle routing, warehouse allocation, and demand forecasting problems.</p>
+                    <ul class="product-features">
+                        <li>Quantum Route Optimization</li>
+                        <li>Demand Forecasting AI</li>
+                        <li>Inventory Management</li>
+                        <li>Carbon Footprint Tracker</li>
+                    </ul>
+                    <div class="product-price">From $20,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Energy</div>
+                    <div class="product-icon">⚡</div>
+                    <h3>QuantumX Grid</h3>
+                    <p>Smart grid optimization platform that uses quantum algorithms to balance energy distribution, predict demand, and integrate renewable sources efficiently.</p>
+                    <ul class="product-features">
+                        <li>Grid Load Balancing</li>
+                        <li>Renewable Integration AI</li>
+                        <li>Predictive Maintenance</li>
+                        <li>Carbon Credit Optimizer</li>
+                    </ul>
+                    <div class="product-price">From $40,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Education</div>
+                    <div class="product-icon">🎓</div>
+                    <h3>QuantumX Academy</h3>
+                    <p>Comprehensive quantum computing education platform with interactive courses, virtual labs, and certification programs for students and professionals.</p>
+                    <ul class="product-features">
+                        <li>500+ Interactive Courses</li>
+                        <li>Virtual Quantum Lab</li>
+                        <li>Industry Certifications</li>
+                        <li>Mentorship Programs</li>
+                    </ul>
+                    <div class="product-price">Free / Premium $49/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">IoT</div>
+                    <div class="product-icon">📡</div>
+                    <h3>QuantumX Edge</h3>
+                    <p>Edge quantum computing devices that bring quantum processing power to IoT networks, autonomous vehicles, and smart city infrastructure.</p>
+                    <ul class="product-features">
+                        <li>Compact Quantum Processor</li>
+                        <li>Edge AI Inference</li>
+                        <li>Mesh Networking Protocol</li>
+                        <li>OTA Quantum Updates</li>
+                    </ul>
+                    <div class="product-price">From $15,000/unit</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Climate</div>
+                    <div class="product-icon">🌍</div>
+                    <h3>QuantumX Climate</h3>
+                    <p>Climate modeling and environmental simulation platform using quantum computing to create high-resolution predictions of weather patterns and climate change impacts.</p>
+                    <ul class="product-features">
+                        <li>Global Climate Simulation</li>
+                        <li>Extreme Weather Prediction</li>
+                        <li>Carbon Capture Optimizer</li>
+                        <li>Ecosystem Impact Modeling</li>
+                    </ul>
+                    <div class="product-price">From $60,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Communication</div>
+                    <div class="product-icon">🔐</div>
+                    <h3>QuantumX SecureLink</h3>
+                    <p>Quantum-encrypted communication platform providing physically unbreakable voice, video, and data channels for government and enterprise customers.</p>
+                    <ul class="product-features">
+                        <li>Quantum Encrypted Calls</li>
+                        <li>Secure File Transfer</li>
+                        <li>Quantum Authentication</li>
+                        <li>Audit Trail & Compliance</li>
+                    </ul>
+                    <div class="product-price">From $30,000/mo</div>
+                </div>
+                <div class="product-card reveal-element">
+                    <div class="product-tier">Research</div>
+                    <div class="product-icon">🔬</div>
+                    <h3>QuantumX LabKit</h3>
+                    <p>Research toolkit for academic institutions and independent researchers. Includes access to quantum hardware, simulation tools, and collaboration features.</p>
+                    <ul class="product-features">
+                        <li>Quantum Hardware Access</li>
+                        <li>Research Paper Templates</li>
+                        <li>Collaboration Workspace</li>
+                        <li>Grant Application Support</li>
+                    </ul>
+                    <div class="product-price">Free for Academia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TECHNOLOGY SHOWCASE ==================== -->
+    <section id="showcase" class="section showcase-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">See It In Action</span>
+                <h2 class="section-title">Technology <span class="gradient-text">Showcase</span></h2>
+                <p class="section-subtitle">Experience the power of quantum computing through interactive demonstrations and real-world application scenarios.</p>
+            </div>
+            <div class="showcase-grid">
+                <div class="showcase-item reveal-element">
+                    <div class="showcase-visual">
+                        <div class="showcase-animation showcase-circuit">
+                            <div class="circuit-line circuit-line-1"></div>
+                            <div class="circuit-line circuit-line-2"></div>
+                            <div class="circuit-line circuit-line-3"></div>
+                            <div class="circuit-gate gate-h">H</div>
+                            <div class="circuit-gate gate-cnot">⊕</div>
+                            <div class="circuit-gate gate-t">T</div>
+                        </div>
+                    </div>
+                    <h3>Quantum Circuit Execution</h3>
+                    <p>Watch quantum gates manipulate qubit states in real-time, creating complex entangled states that encode solutions to optimization problems.</p>
+                </div>
+                <div class="showcase-item reveal-element">
+                    <div class="showcase-visual">
+                        <div class="showcase-animation showcase-molecule">
+                            <div class="atom atom-1"><span></span></div>
+                            <div class="atom atom-2"><span></span></div>
+                            <div class="atom atom-3"><span></span></div>
+                            <div class="bond bond-1"></div>
+                            <div class="bond bond-2"></div>
+                        </div>
+                    </div>
+                    <h3>Molecular Simulation</h3>
+                    <p>Observe quantum mechanical simulation of molecular interactions at the atomic level, revealing chemical properties invisible to classical methods.</p>
+                </div>
+                <div class="showcase-item reveal-element">
+                    <div class="showcase-visual">
+                        <div class="showcase-animation showcase-network">
+                            <div class="net-node net-node-1"></div>
+                            <div class="net-node net-node-2"></div>
+                            <div class="net-node net-node-3"></div>
+                            <div class="net-node net-node-4"></div>
+                            <div class="net-link net-link-1"></div>
+                            <div class="net-link net-link-2"></div>
+                            <div class="net-link net-link-3"></div>
+                        </div>
+                    </div>
+                    <h3>Network Optimization</h3>
+                    <p>See quantum algorithms find optimal routing paths through complex networks with millions of nodes in milliseconds, not hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ANALYTICS DASHBOARD ==================== -->
+    <section id="dashboard" class="section dashboard-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">System Overview</span>
+                <h2 class="section-title">Analytics <span class="gradient-text">Dashboard</span></h2>
+                <p class="section-subtitle">Real-time monitoring of our global quantum computing infrastructure, AI systems, and network performance metrics.</p>
+            </div>
+            <div class="dashboard-grid reveal-element">
+                <div class="dash-card dash-card-large">
+                    <div class="dash-card-header">
+                        <h4>Quantum Processing Power</h4>
+                        <span class="dash-live">● LIVE</span>
+                    </div>
+                    <div class="dash-chart" id="dash-chart-power">
+                        <div class="chart-bars">
+                            <div class="chart-bar" style="--bar-height: 65%"></div>
+                            <div class="chart-bar" style="--bar-height: 78%"></div>
+                            <div class="chart-bar" style="--bar-height: 52%"></div>
+                            <div class="chart-bar" style="--bar-height: 89%"></div>
+                            <div class="chart-bar" style="--bar-height: 71%"></div>
+                            <div class="chart-bar" style="--bar-height: 94%"></div>
+                            <div class="chart-bar" style="--bar-height: 82%"></div>
+                            <div class="chart-bar" style="--bar-height: 67%"></div>
+                            <div class="chart-bar" style="--bar-height: 91%"></div>
+                            <div class="chart-bar" style="--bar-height: 76%"></div>
+                            <div class="chart-bar" style="--bar-height: 85%"></div>
+                            <div class="chart-bar" style="--bar-height: 93%"></div>
+                        </div>
+                    </div>
+                    <div class="dash-card-footer">
+                        <span>Total Qubit-Hours: 847,293</span>
+                        <span class="dash-trend dash-trend-up">↑ 23.4%</span>
+                    </div>
+                </div>
+                <div class="dash-card">
+                    <div class="dash-card-header">
+                        <h4>Active Quantum Jobs</h4>
+                        <span class="dash-live">● LIVE</span>
+                    </div>
+                    <div class="dash-big-number" id="dash-jobs">12,847</div>
+                    <div class="dash-sub-info">
+                        <span>Queued: 3,291</span>
+                        <span>Running: 9,556</span>
+                    </div>
+                </div>
+                <div class="dash-card">
+                    <div class="dash-card-header">
+                        <h4>System Health</h4>
+                        <span class="dash-status dash-status-good">● Optimal</span>
+                    </div>
+                    <div class="dash-health-ring">
+                        <svg viewBox="0 0 100 100" class="health-ring-svg">
+                            <circle cx="50" cy="50" r="40" class="health-ring-bg"/>
+                            <circle cx="50" cy="50" r="40" class="health-ring-fill" style="--health-percent: 99.7"/>
+                        </svg>
+                        <div class="health-ring-text">99.7%</div>
+                    </div>
+                </div>
+                <div class="dash-card dash-card-wide">
+                    <div class="dash-card-header">
+                        <h4>Network Traffic Distribution</h4>
+                        <span class="dash-period">Last 24 Hours</span>
+                    </div>
+                    <div class="dash-traffic-bars">
+                        <div class="traffic-bar-item">
+                            <span class="traffic-label">North America</span>
+                            <div class="traffic-bar"><div class="traffic-fill" data-width="87"></div></div>
+                            <span class="traffic-value">87%</span>
+                        </div>
+                        <div class="traffic-bar-item">
+                            <span class="traffic-label">Europe</span>
+                            <div class="traffic-bar"><div class="traffic-fill" data-width="72"></div></div>
+                            <span class="traffic-value">72%</span>
+                        </div>
+                        <div class="traffic-bar-item">
+                            <span class="traffic-label">Asia Pacific</span>
+                            <div class="traffic-bar"><div class="traffic-fill" data-width="68"></div></div>
+                            <span class="traffic-value">68%</span>
+                        </div>
+                        <div class="traffic-bar-item">
+                            <span class="traffic-label">Middle East</span>
+                            <div class="traffic-bar"><div class="traffic-fill" data-width="45"></div></div>
+                            <span class="traffic-value">45%</span>
+                        </div>
+                        <div class="traffic-bar-item">
+                            <span class="traffic-label">South America</span>
+                            <div class="traffic-bar"><div class="traffic-fill" data-width="34"></div></div>
+                            <span class="traffic-value">34%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dash-card">
+                    <div class="dash-card-header">
+                        <h4>AI Model Accuracy</h4>
+                    </div>
+                    <div class="dash-accuracy">
+                        <div class="accuracy-item">
+                            <span>Vision</span>
+                            <div class="accuracy-bar"><div class="accuracy-fill" data-width="98"></div></div>
+                        </div>
+                        <div class="accuracy-item">
+                            <span>NLP</span>
+                            <div class="accuracy-bar"><div class="accuracy-fill" data-width="96"></div></div>
+                        </div>
+                        <div class="accuracy-item">
+                            <span>Predict</span>
+                            <div class="accuracy-bar"><div class="accuracy-fill" data-width="94"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMPANY STATISTICS ==================== -->
+    <section id="stats" class="section stats-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">By The Numbers</span>
+                <h2 class="section-title">Company <span class="gradient-text">Statistics</span></h2>
+            </div>
+            <div class="stats-grid reveal-element">
+                <div class="stat-card">
+                    <div class="stat-icon">⬡</div>
+                    <div class="stat-number" data-count="12847">0</div>
+                    <div class="stat-label">Employees Worldwide</div>
+                    <div class="stat-growth">+34% YoY</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">◈</div>
+                    <div class="stat-number" data-count="3200">0</div>
+                    <div class="stat-label">Research Papers Published</div>
+                    <div class="stat-growth">+28% YoY</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚛</div>
+                    <div class="stat-number" data-count="50000">0</div>
+                    <div class="stat-label">Enterprise Customers</div>
+                    <div class="stat-growth">+67% YoY</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🔐</div>
+                    <div class="stat-number" data-count="847">0</div>
+                    <div class="stat-label">Patents Granted</div>
+                    <div class="stat-growth">+41% YoY</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-number" data-count="43">0</div>
+                    <div class="stat-label">Countries of Operation</div>
+                    <div class="stat-growth">+8 New Markets</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-number" data-count="18" data-prefix="$" data-suffix="B">0</div>
+                    <div class="stat-label">Annual Revenue</div>
+                    <div class="stat-growth">+52% YoY</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎓</div>
+                    <div class="stat-number" data-count="250000">0</div>
+                    <div class="stat-label">Students Educated</div>
+                    <div class="stat-growth">+120% YoY</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-number" data-count="156">0</div>
+                    <div class="stat-label">Industry Awards</div>
+                    <div class="stat-growth">+23 This Year</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">What They Say</span>
+                <h2 class="section-title">Client <span class="gradient-text">Testimonials</span></h2>
+                <p class="section-subtitle">Hear from the industry leaders and organizations that have transformed their operations with QuantumX technology.</p>
+            </div>
+            <div class="testimonials-grid reveal-element">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">QuantumX Nexus has fundamentally transformed our drug discovery pipeline. What used to take our team 18 months of computational chemistry now takes under three weeks. The quantum molecular simulation capabilities are nothing short of revolutionary for pharmaceutical research.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DR</div>
+                        <div class="author-info">
+                            <h4>Dr. Rebecca Thornton</h4>
+                            <span>Chief Scientific Officer, NovaBio Pharmaceuticals</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">The quantum-encrypted communication network provided by QuantumX Shield has given our financial institution the highest level of security available anywhere on Earth. Our regulatory compliance team considers it essential infrastructure for protecting client assets.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h4>Marcus Klein</h4>
+                            <span>CTO, Meridian Global Banking Group</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">We integrated QuantumX Route into our global supply chain and achieved a 34% reduction in transportation costs within the first quarter. The quantum optimization algorithms find solutions that our classical systems simply could not discover in any reasonable timeframe.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SL</div>
+                        <div class="author-info">
+                            <h4>Sarah Liu</h4>
+                            <span>VP of Operations, TransGlobal Logistics</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">The QuantumX Academy platform has enabled us to train over 5,000 of our engineers in quantum computing fundamentals in under six months. The interactive labs and certification programs are the best in the industry, bar none.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JP</div>
+                        <div class="author-info">
+                            <h4>James Park</h4>
+                            <span>Director of Engineering, TechVault Systems</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">QuantumX Climate has improved our weather prediction accuracy by 40% compared to our previous models. The quantum simulation of atmospheric dynamics at unprecedented resolution has saved lives through more accurate severe weather warnings.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AN</div>
+                        <div class="author-info">
+                            <h4>Dr. Amara Ndiaye</h4>
+                            <span>Director, World Meteorological Research Institute</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Our energy grid optimization using QuantumX Grid has reduced waste by 22% and enabled seamless integration of 40% more renewable energy sources. The return on investment was realized within the first eight months of deployment.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EW</div>
+                        <div class="author-info">
+                            <h4>Elena Vasquez-Wong</h4>
+                            <span>CEO, Pacific Energy Networks</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ SECTION ==================== -->
+    <section id="faq" class="section faq-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Common Questions</span>
+                <h2 class="section-title">Frequently <span class="gradient-text">Asked Questions</span></h2>
+                <p class="section-subtitle">Everything you need to know about quantum computing, our technology platform, and how QuantumX can transform your organization.</p>
+            </div>
+            <div class="faq-container reveal-element">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is quantum computing and how does it differ from classical computing?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Quantum computing harnesses the principles of quantum mechanics — specifically superposition, entanglement, and interference — to process information in fundamentally different ways than classical computers. While classical computers use bits (0 or 1), quantum computers use qubits that can exist in a superposition of both states simultaneously. This allows quantum computers to explore many possible solutions to a problem at the same time, providing exponential speedups for certain classes of problems including optimization, molecular simulation, cryptography, and machine learning. QuantumX makes this power accessible through our cloud platform and enterprise solutions.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How can my organization benefit from quantum computing today?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Quantum computing is no longer a future technology — it is delivering real value today. Organizations in pharmaceuticals use our systems to accelerate drug discovery by 87%. Financial institutions optimize portfolios and detect fraud with quantum algorithms. Logistics companies reduce transportation costs by 34% through quantum route optimization. Energy providers integrate more renewable sources into their grids using quantum scheduling. Through QuantumX Nexus and QuantumX Cloud, you can access real quantum hardware immediately and begin solving problems that are intractable for classical computers.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is quantum computing secure? What about quantum threats to encryption?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Security is at the core of everything we build at QuantumX. While quantum computers can theoretically break certain classical encryption algorithms (like RSA), QuantumX Shield provides post-quantum cryptographic solutions that are resistant to both classical and quantum attacks. Our Quantum Key Distribution (QKD) system uses the laws of physics to create theoretically unbreakable encryption keys — any attempt to intercept the key fundamentally alters the quantum state, immediately alerting all parties. We recommend that all organizations begin migrating to post-quantum cryptography now to protect against future quantum threats.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What programming languages and tools does QuantumX support?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>QuantumX supports a comprehensive ecosystem of development tools. Our primary SDK is available in Python, C++, Rust, and JavaScript. QuantumX Studio provides a visual circuit designer for those who prefer graphical programming. We support popular quantum programming frameworks including Qiskit, Cirq, and our own QuantumX Language (QXL) which provides high-level abstractions for common quantum algorithms. Our REST APIs allow integration with any programming language, and our Jupyter notebook integration makes it easy to experiment with quantum algorithms interactively.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How does QuantumX handle quantum error correction?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Error correction is one of the most critical challenges in quantum computing, and QuantumX is a world leader in this domain. We use advanced surface codes and color codes that encode logical qubits across multiple physical qubits, detecting and correcting errors in real-time without disturbing the quantum computation. Our topological error correction approach achieves logical error rates below 10^-12, enabling the execution of quantum circuits with millions of gates. This fault-tolerant architecture is what makes our systems practical for real-world applications rather than just laboratory demonstrations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the pricing model for QuantumX products?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>QuantumX offers flexible pricing models designed for organizations of all sizes. QuantumX Cloud uses pay-per-use pricing starting at $0.01 per qubit-second, making it accessible for startups and researchers. Enterprise products like Nexus, Shield, and Mind use subscription models with custom pricing based on your organization's needs, typically ranging from $15,000 to $75,000 per month. We also offer free tiers for academic institutions through QuantumX LabKit and QuantumX Academy. Contact our sales team for a customized quote based on your specific requirements and use cases.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Does QuantumX provide training and support for quantum computing?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. QuantumX Academy offers over 500 interactive courses covering everything from quantum computing fundamentals to advanced algorithm design. Our certification programs are recognized industry-wide and can be completed at your own pace. Enterprise customers receive dedicated technical support with guaranteed response times, access to our quantum solutions architects who help design optimal workflows, and regular training workshops. We also maintain extensive documentation, community forums, and a developer support team available 24/7 across all time zones.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What industries does QuantumX serve?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>QuantumX serves virtually every major industry sector. In healthcare and pharmaceuticals, we accelerate drug discovery and genomic analysis. In finance, we optimize portfolios and detect fraud. In logistics and transportation, we solve complex routing problems. In energy, we optimize grid operations and renewable integration. In cybersecurity, we provide quantum-safe encryption. In materials science, we simulate novel materials. In climate science, we model atmospheric dynamics. In government, we provide secure communications. Our platform is industry-agnostic — any organization facing computationally complex problems can benefit from quantum computing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header reveal-element">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="gradient-text">QuantumX</span></h2>
+                <p class="section-subtitle">Ready to transform your organization with quantum computing? Our team is here to help you get started.</p>
+            </div>
+            <div class="contact-grid reveal-element">
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company" placeholder="Your company name">
+                            </div>
+                            <div class="form-group">
+                                <label for="interest">Area of Interest</label>
+                                <select id="interest" name="interest">
+                                    <option value="">Select a product</option>
+                                    <option value="nexus">QuantumX Nexus</option>
+                                    <option value="cloud">QuantumX Cloud</option>
+                                    <option value="shield">QuantumX Shield</option>
+                                    <option value="mind">QuantumX Mind</option>
+                                    <option value="insight">QuantumX Insight</option>
+                                    <option value="biosim">QuantumX BioSim</option>
+                                    <option value="finance">QuantumX Finance</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project and how we can help..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow btn-full">
+                            <span class="btn-icon">◈</span>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📍</div>
+                        <h4>Headquarters</h4>
+                        <p>QuantumX Tower, Innovation District<br>San Francisco, CA 94105, United States</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📞</div>
+                        <h4>Phone</h4>
+                        <p>+1 (XXX) XXX-XXXX</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">✉</div>
+                        <h4>Email</h4>
+                        <p>contact@quantumx.tech</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">🕐</div>
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 8:00 PM PST<br>24/7 Technical Support Available</p>
+                    </div>
+                    <div class="contact-social">
+                        <h4>Connect With Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="TikTok" title="TikTok">
+                                <span class="social-icon">♪</span>
+                                <span>TikTok</span>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Telegram" title="Telegram">
+                                <span class="social-icon">✈</span>
+                                <span>Telegram</span>
+                            </a>
+                            <a href="#" class="social-link" aria-label="GitHub" title="GitHub">
+                                <span class="social-icon">⌥</span>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⬡</span>
+                        <span class="logo-text">Quantum<span class="logo-accent">X</span></span>
+                    </div>
+                    <p class="footer-desc">Pioneering the convergence of quantum computing, artificial intelligence, and advanced cryptography to solve humanity's most complex challenges.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link" aria-label="TikTok">♪</a>
+                        <a href="#" class="footer-social-link" aria-label="Telegram">✈</a>
+                        <a href="#" class="footer-social-link" aria-label="GitHub">⌥</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#products">QuantumX Nexus</a></li>
+                        <li><a href="#products">QuantumX Cloud</a></li>
+                        <li><a href="#products">QuantumX Shield</a></li>
+                        <li><a href="#products">QuantumX Mind</a></li>
+                        <li><a href="#products">QuantumX Insight</a></li>
+                        <li><a href="#products">QuantumX Studio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#labs">Research Labs</a></li>
+                        <li><a href="#timeline">Our Journey</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press Room</a></li>
+                        <li><a href="#">Investor Relations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Research Papers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                        <li><a href="#">Status Page</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Compliance</a></li>
+                        <li><a href="#">Ethics Board</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 QuantumX Corporation. All rights reserved.</p>
+                <p>Designed & Developed by <span class="developer-name">Ramez</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
